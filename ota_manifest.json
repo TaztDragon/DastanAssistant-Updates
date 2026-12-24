@@ -1,9 +1,9 @@
 {
-    "version":  "0.5.0",
-    "build":  5000,
-    "notes":  "Dastan mensageiro: cobranças com o app fechado, tela de bloqueio e atualizações pelo próprio app.",
+    "version":  "0.6.0",
+    "build":  6000,
+    "notes":  "Nova aba Brincar (mini-game da garrafa); o Dastan agora só sai do app para cobrar lembretes; exportar e importar backup.",
     "mandatory":  false,
-    "published_at":  "2026-12-24T15:42:03-03:00",
-    "apk_url":  "https://github.com/TaztDragon/DastanAssistant-Updates/releases/download/v0.5.0/DastanAssistant-0.5.0.apk",
-    "apk_sha256":  "5c76d0e3a81fa129babf1227331e4a8e2cf3ef745164c6159110238c37cd5c34"
+    "published_at":  "2026-12-24T16:35:57-03:00",
+    "apk_url":  "https://github.com/TaztDragon/DastanAssistant-Updates/releases/download/v0.6.0/DastanAssistant-0.6.0.apk",
+    "apk_sha256":  "902fbe732210d8db2d68392390ba4bfbb2d43cfcd1afc698b12d68f014f34f16"
 }
