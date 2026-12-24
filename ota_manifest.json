@@ -1,0 +1,9 @@
+{
+    "version":  "0.5.0",
+    "build":  5000,
+    "notes":  "Dastan mensageiro: cobranças com o app fechado, tela de bloqueio e atualizações pelo próprio app.",
+    "mandatory":  false,
+    "published_at":  "2026-12-24T15:42:03-03:00",
+    "apk_url":  "https://github.com/TaztDragon/DastanAssistant-Updates/releases/download/v0.5.0/DastanAssistant-0.5.0.apk",
+    "apk_sha256":  "5c76d0e3a81fa129babf1227331e4a8e2cf3ef745164c6159110238c37cd5c34"
+}
