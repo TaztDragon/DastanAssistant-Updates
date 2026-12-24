@@ -1,9 +1,9 @@
 {
-    "version":  "0.6.0",
-    "build":  6000,
-    "notes":  "Nova aba Brincar (mini-game da garrafa); o Dastan agora só sai do app para cobrar lembretes; exportar e importar backup.",
+    "version":  "0.6.1",
+    "build":  6001,
+    "notes":  "Dastan agora bebe água de verdade, na vasilha; corrigidas as gotas do xixi fora do lugar.",
     "mandatory":  false,
-    "published_at":  "2026-12-24T16:35:57-03:00",
-    "apk_url":  "https://github.com/TaztDragon/DastanAssistant-Updates/releases/download/v0.6.0/DastanAssistant-0.6.0.apk",
-    "apk_sha256":  "902fbe732210d8db2d68392390ba4bfbb2d43cfcd1afc698b12d68f014f34f16"
+    "published_at":  "2026-12-24T17:15:36-03:00",
+    "apk_url":  "https://github.com/TaztDragon/DastanAssistant-Updates/releases/download/v0.6.1/DastanAssistant-0.6.1.apk",
+    "apk_sha256":  "44407fb9f38bf0047e90b5246baed812f7997edcad4ab159fbdb14511ec0a1e3"
 }
